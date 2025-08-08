@@ -1,0 +1,15 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React (client build artifacts)
+client/build/
+client/node_modules/
+
+# Server
+server/node_modules/
+
+# Env files
+*.env
